@@ -2,12 +2,12 @@
 // category: web, event, sns, editorial, archive
 // 이미지를 저장소의 images 폴더에 두고 "images/파일명.jpg" 경로를 넣으면 됩니다.
 const projects = [
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_01.jpg' },
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_02.jpg' },
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_03.jpg' },
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_04.jpg' },
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_05.jpg' },
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_06.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'/img/landing_01.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'/img/landing_02.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'/img/landing_03.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'/img/landing_04.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'/img/landing_05.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'/img/landing_06.jpg' },
   { category:'event', title:'시즌 프로모션 페이지', detail:'기획 · 이벤트 디자인', image:'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85' },
   { category:'event', title:'뷰티 시술 캠페인', detail:'프로모션 비주얼 · 랜딩 페이지', image:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85' },
   { category:'event', title:'신제품 런칭 이벤트', detail:'이벤트 페이지 · 상세 구성', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1100&q=85' },
