@@ -234,6 +234,7 @@ a {
     right: 2%;
     bottom: 65px;
     z-index: 0;
+    font-family: Arial, sans-serif;
     color: var(--pink);
     font-size: 50px;
     animation: spin 20s linear infinite
@@ -897,9 +898,10 @@ a {
     }
 
     .intro-star {
-        font-size: 32px;
+        font-size: 28px;
         right: 8%;
-        bottom: 110px
+        bottom: 110px;
+        animation: none
     }
 
     .category-index {
