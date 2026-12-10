@@ -467,7 +467,8 @@ a {
 
 .web-grid .project-image {
     aspect-ratio: .72;
-    background: #e9e8e2
+    background: #e5e5e5;
+    border-radius: .5em
 }
 
 .web-grid .project-image img {
