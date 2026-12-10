@@ -1,37 +1,52 @@
-// 프로젝트를 추가하거나 수정할 때는 아래 목록만 편집하세요.
-// image 경로를 본인 이미지 파일로 바꾸면 됩니다. 예: "images/project-01.jpg"
+// 프로젝트를 추가/수정할 때는 이 배열만 편집하세요.
+// category: web, event, sns, editorial, archive
+// 이미지를 저장소의 images 폴더에 두고 "images/파일명.jpg" 경로를 넣으면 됩니다.
 const projects = [
-  { title: 'Morrow — 라이프스타일 스토어', category: 'E-commerce', type: '디자인 · 퍼블리싱', image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85' },
-  { title: 'Onda — 스킨케어 브랜드', category: 'Brand Website', type: '디자인 · 퍼블리싱', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=85' },
-  { title: 'Atelier N — 공간 디자인', category: 'Portfolio', type: '웹디자인', image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85' },
-  { title: 'Daily Objects — 온라인 스토어', category: 'E-commerce', type: '디자인 · 퍼블리싱', image: 'https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85' },
-  { title: 'Serein — 카페 브랜드', category: 'Brand Website', type: '웹디자인', image: 'https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85' },
-  { title: 'Form & Field — 제품 소개', category: 'Campaign', type: '디자인 · 퍼블리싱', image: 'https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&q=85' }
+  { category:'web', title:'뷰티 클리닉 메인 페이지', detail:'브랜드 사이트 · 반응형 웹', image:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1500&q=85' },
+  { category:'web', title:'피부 시술 상세 페이지', detail:'UI 디자인 · 퍼블리싱', image:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1100&q=85' },
+  { category:'web', title:'뷰티 브랜드 모바일 페이지', detail:'모바일 웹 · 콘텐츠 구성', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85' },
+  { category:'event', title:'시즌 프로모션 페이지', detail:'기획 · 이벤트 디자인', image:'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85' },
+  { category:'event', title:'뷰티 시술 캠페인', detail:'프로모션 비주얼 · 랜딩 페이지', image:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85' },
+  { category:'event', title:'신제품 런칭 이벤트', detail:'이벤트 페이지 · 상세 구성', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1100&q=85' },
+  { category:'sns', title:'뷰티 시술 콘텐츠', detail:'SNS 카드 콘텐츠', image:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85' },
+  { category:'sns', title:'브랜드 프로모션 카드뉴스', detail:'콘텐츠 기획 · 디자인', image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=85' },
+  { category:'sns', title:'제품 사용 가이드', detail:'SNS 콘텐츠 · 인포그래픽', image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85' },
+  { category:'sns', title:'시즌 캠페인 비주얼', detail:'피드 · 배너 디자인', image:'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85' },
+  { category:'editorial', title:'뷰티 브랜드 에디토리얼', detail:'이미지 · 타이포그래피 레이아웃', image:'https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1400&q=85' },
+  { category:'editorial', title:'콘텐츠 레이아웃 모음', detail:'편집 디자인 · 비주얼 구성', image:'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=85' },
+  { category:'archive', title:'Beauty visual 01', detail:'Web visual', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 02', detail:'Campaign', image:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 03', detail:'Social content', image:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 04', detail:'Promotion', image:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 05', detail:'Web visual', image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 06', detail:'Editorial', image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 07', detail:'Social content', image:'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=750&q=80' },
+  { category:'archive', title:'Beauty visual 08', detail:'Campaign', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=750&q=80' }
 ];
 
-const projectGrid = document.querySelector('#projectGrid');
-projectGrid.innerHTML = projects.map((project, index) => `
-  <article class="project-card">
-    <a class="project-image" href="#" aria-label="${project.title} 프로젝트 보기">
-      <img src="${project.image}" alt="${project.title} 프로젝트 이미지" loading="lazy">
-      <span class="project-index">0${index + 1} / ${project.category}</span>
-    </a>
-    <div class="project-info">
-      <div><h3>${project.title}</h3><p>${project.category}</p></div>
-      <span class="project-type">${project.type}</span>
-    </div>
-  </article>
-`).join('');
+const categoryNames = { web:'WEB', event:'EVENT', sns:'SNS', editorial:'EDITORIAL', archive:'ARCHIVE' };
+Object.keys(categoryNames).forEach(category => {
+  const list = projects.filter(project => project.category === category);
+  const target = document.querySelector(`[data-projects="${category}"]`);
+  if (!target) return;
+  target.innerHTML = list.map((project,index) => `
+    <article class="project-card" tabindex="0" role="button" aria-label="${project.title} 크게 보기" data-title="${project.title}" data-image="${project.image}">
+      <div class="project-image"><img src="${project.image}" alt="${project.title}" loading="lazy"></div>
+      <div class="project-caption"><div><h3>${project.title}</h3><p>${project.detail}</p></div><span class="project-no">${categoryNames[category]} / ${String(index+1).padStart(2,'0')}</span></div>
+    </article>`).join('');
+  const count = document.querySelector(`[data-count="${category}"]`);
+  if (count) count.textContent = `${String(list.length).padStart(2,'0')} ${category === 'archive' ? 'CUTS' : 'PROJECTS'}`;
+});
 
 document.querySelector('#year').textContent = new Date().getFullYear();
-const menuToggle = document.querySelector('.menu-toggle');
-const mainNav = document.querySelector('.main-nav');
-menuToggle.addEventListener('click', () => {
-  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-  menuToggle.setAttribute('aria-expanded', String(!isOpen));
-  mainNav.classList.toggle('is-open', !isOpen);
-});
-mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  menuToggle.setAttribute('aria-expanded', 'false');
-  mainNav.classList.remove('is-open');
-}));
+const menuButton = document.querySelector('.menu-btn');
+const nav = document.querySelector('.nav');
+menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menuButton.setAttribute('aria-expanded','false');nav.classList.remove('open')}));
+const lightbox=document.querySelector('.lightbox');
+const lightboxImage=lightbox.querySelector('img');
+const lightboxCaption=lightbox.querySelector('.lightbox-caption');
+function openProject(card){lightboxImage.src=card.dataset.image;lightboxImage.alt=card.dataset.title;lightboxCaption.textContent=card.dataset.title;lightbox.showModal()}
+document.querySelectorAll('.project-card').forEach(card=>{card.addEventListener('click',()=>openProject(card));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject(card)}})});
+lightbox.querySelector('.lightbox-close').addEventListener('click',()=>lightbox.close());
+lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
