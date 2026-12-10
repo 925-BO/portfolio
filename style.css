@@ -672,34 +672,37 @@ a {
     box-sizing: border-box;
     border: 0;
     background: transparent;
-    width: min(88vw, 720px);
-    height: min(92vh, 1100px);
-    max-width: none;
-    max-height: none;
+    width: fit-content;
+    height: fit-content;
+    max-width: 92vw;
+    max-height: 92vh;
     padding: 0;
     display: flex;
     flex-direction: column;
-    overflow: hidden
+    overflow: visible
 }
 
 .lightbox::backdrop {
-    background: transparent
+    background: rgba(0, 0, 0, .76)
 }
 
 .lightbox img {
     display: block;
-    flex: 1 1 auto;
+    flex: 0 1 auto;
     min-height: 0;
-    width: 100%;
+    width: auto;
+    height: auto;
+    max-width: 88vw;
+    max-height: calc(92vh - 42px);
     object-fit: contain;
-    margin: auto
+    margin: 0
 }
 
 .lightbox-close {
     position: relative;
     flex: 0 0 30px;
     align-self: flex-end;
-    margin: 0 0 8px auto;
+    margin: 0 0 5px auto;
     border: 0;
     border-radius: 50%;
     width: 30px;
@@ -1103,16 +1106,21 @@ a {
     }
 
     .lightbox {
-        width: min(92vw, 720px);
-        height: 92vh;
-        padding: 0
+        max-width: 94vw;
+        max-height: 94vh
     }
 
     .lightbox-close {
         width: 28px;
         height: 28px;
         flex-basis: 28px;
-        margin-bottom: 8px
+        margin-bottom: -8px;
+        z-index: 1
+    }
+
+    .lightbox img {
+        max-width: 92vw;
+        max-height: calc(94vh - 28px)
     }
 
     .lightbox-close::before,
