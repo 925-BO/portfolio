@@ -2,16 +2,24 @@
 // category: web, event, sns, editorial, archive
 // 이미지를 저장소의 images 폴더에 두고 "images/파일명.jpg" 경로를 넣으면 됩니다.
 const projects = [
-  { category:'web', title:'뷰티 클리닉 메인 페이지', detail:'브랜드 사이트 · 반응형 웹', image:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1500&q=85' },
-  { category:'web', title:'피부 시술 상세 페이지', detail:'UI 디자인 · 퍼블리싱', image:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1100&q=85' },
-  { category:'web', title:'뷰티 브랜드 모바일 페이지', detail:'모바일 웹 · 콘텐츠 구성', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_01.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_02.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_03.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_04.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_05.jpg' },
+  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:'img/landing_06.jpg' },
   { category:'event', title:'시즌 프로모션 페이지', detail:'기획 · 이벤트 디자인', image:'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85' },
   { category:'event', title:'뷰티 시술 캠페인', detail:'프로모션 비주얼 · 랜딩 페이지', image:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85' },
   { category:'event', title:'신제품 런칭 이벤트', detail:'이벤트 페이지 · 상세 구성', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1100&q=85' },
+  { category:'event', title:'브랜드 스페셜 프로모션', detail:'캠페인 기획 · 랜딩 페이지', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85' },
   { category:'sns', title:'뷰티 시술 콘텐츠', detail:'SNS 카드 콘텐츠', image:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85' },
   { category:'sns', title:'브랜드 프로모션 카드뉴스', detail:'콘텐츠 기획 · 디자인', image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=85' },
   { category:'sns', title:'제품 사용 가이드', detail:'SNS 콘텐츠 · 인포그래픽', image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85' },
   { category:'sns', title:'시즌 캠페인 비주얼', detail:'피드 · 배너 디자인', image:'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85' },
+  { category:'sns', title:'신제품 런칭 콘텐츠', detail:'SNS 캠페인 · 비주얼 디자인', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85' },
+  { category:'sns', title:'스킨케어 브랜드 스토리', detail:'브랜드 콘텐츠 · 아트 디렉션', image:'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=1100&q=85' },
+  { category:'sns', title:'뷰티 팁 콘텐츠 시리즈', detail:'콘텐츠 기획 · 카드 디자인', image:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1100&q=85' },
+  { category:'sns', title:'시즌 기획전 콘텐츠', detail:'프로모션 콘텐츠 · 피드 디자인', image:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1100&q=85' },
   { category:'editorial', title:'뷰티 브랜드 에디토리얼', detail:'이미지 · 타이포그래피 레이아웃', image:'https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1400&q=85' },
   { category:'editorial', title:'콘텐츠 레이아웃 모음', detail:'편집 디자인 · 비주얼 구성', image:'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=85' },
   { category:'archive', title:'Beauty visual 01', detail:'Web visual', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=750&q=80' },
@@ -39,6 +47,10 @@ Object.keys(categoryNames).forEach(category => {
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+document.addEventListener('contextmenu', event => event.preventDefault());
+document.addEventListener('dragstart', event => {
+  if (event.target instanceof HTMLImageElement) event.preventDefault();
+});
 const menuButton = document.querySelector('.menu-btn');
 const nav = document.querySelector('.nav');
 menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
