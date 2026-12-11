@@ -701,7 +701,7 @@ a {
 }
 
 .lightbox.is-scrollable {
-    width: min(90vw, 720px);
+    width: min(63vw, 504px);
     height: 92vh;
     max-height: 92vh;
     overflow-x: hidden;
@@ -822,6 +822,10 @@ a {
     .event-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 12px
+    }
+
+    .lightbox.is-scrollable {
+        width: min(82.8vw, 648px)
     }
 
     .sns-grid {
@@ -1138,7 +1142,7 @@ a {
     }
 
     .lightbox.is-scrollable {
-        width: 92vw;
+        width: min(82.8vw, 648px);
         height: 90vh;
         max-height: 90vh
     }
