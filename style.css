@@ -360,6 +360,7 @@ a {
 }
 
 .work-heading h2 span {
+    display: block;
     font-size: .65em;
     font-weight: 400;
     color: #797a74;
