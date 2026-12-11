@@ -705,7 +705,12 @@ a {
     max-height: 92vh;
     overflow-x: hidden;
     overflow-y: auto;
+    scrollbar-width: none;
     overscroll-behavior: contain
+}
+
+.lightbox.is-scrollable::-webkit-scrollbar {
+    display: none
 }
 
 .lightbox.is-scrollable img {

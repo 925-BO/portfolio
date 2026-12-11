@@ -66,7 +66,16 @@ menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('ari
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menuButton.setAttribute('aria-expanded','false');nav.classList.remove('open')}));
 const lightbox=document.querySelector('.lightbox');
 const lightboxImage=lightbox.querySelector('img');
-function openProject(card){lightbox.classList.toggle('is-scrollable',card.dataset.category==='event');lightbox.scrollTop=0;lightboxImage.src=card.dataset.image;lightboxImage.alt=card.dataset.title;lightbox.showModal()}
+function openProject(card){
+  lightbox.classList.toggle('is-scrollable',card.dataset.category==='event');
+  lightboxImage.onload=()=>{lightbox.scrollTop=0};
+  lightboxImage.src=card.dataset.image;
+  lightboxImage.alt=card.dataset.title;
+  lightbox.showModal();
+  lightbox.focus({preventScroll:true});
+  lightbox.scrollTop=0;
+  requestAnimationFrame(()=>{lightbox.scrollTop=0});
+}
 document.querySelectorAll('.project-card').forEach(card=>{card.addEventListener('click',()=>openProject(card));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject(card)}})});
 lightbox.querySelector('.lightbox-close').addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
