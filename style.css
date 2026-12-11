@@ -353,15 +353,15 @@ a {
 
 .work-heading h2 {
     font-size: clamp(30px, 4vw, 53px);
-    line-height: 1.05;
-    letter-spacing: -.07em;
+    line-height: 1.15;
+    letter-spacing: -.05em;
     margin: 0 0 12px;
     font-weight: 600
 }
 
 .work-heading h2 span {
     display: block;
-    font-size: .65em;
+    font-size: .55em;
     font-weight: 400;
     color: #797a74;
     letter-spacing: -.045em
