@@ -386,7 +386,7 @@ a {
 .project-card {
     min-width: 0;
     position: relative;
-    cursor: zoom-in
+    cursor: pointer
 }
 
 .project-image {
