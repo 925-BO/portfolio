@@ -485,12 +485,12 @@ a {
 }
 
 .event-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px 18px
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px 16px
 }
 
 .event-grid .project-image {
-    aspect-ratio: 1.28
+    aspect-ratio: 1
 }
 
 .event-section .project-image {
@@ -498,8 +498,7 @@ a {
 }
 
 .event-section .project-image img {
-    mix-blend-mode: multiply;
-    filter: saturate(1.2)
+    filter: saturate(1.08)
 }
 
 .sns-section {
@@ -700,6 +699,24 @@ a {
     margin: 0
 }
 
+.lightbox.is-scrollable {
+    width: min(90vw, 720px);
+    height: 92vh;
+    max-height: 92vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain
+}
+
+.lightbox.is-scrollable img {
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    object-fit: initial
+}
+
 .lightbox-close {
     position: relative;
     order: 2;
@@ -797,7 +814,8 @@ a {
     }
 
     .event-grid {
-        gap: 10px
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px
     }
 
     .sns-grid {
@@ -1040,7 +1058,7 @@ a {
     }
 
     .event-grid .project-image {
-        aspect-ratio: 1.05
+        aspect-ratio: 1
     }
 
     .sns-grid {
@@ -1111,6 +1129,12 @@ a {
     .lightbox {
         max-width: 94vw;
         max-height: 94vh
+    }
+
+    .lightbox.is-scrollable {
+        width: 92vw;
+        height: 90vh;
+        max-height: 90vh
     }
 
     .lightbox-close {

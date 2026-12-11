@@ -9,10 +9,18 @@ const projects = [
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_04.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_05.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_06.jpg` },
-  { category:'event', title:'시즌 프로모션 페이지', detail:'기획 · 이벤트 디자인', image:'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85' },
-  { category:'event', title:'뷰티 시술 캠페인', detail:'프로모션 비주얼 · 랜딩 페이지', image:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85' },
-  { category:'event', title:'신제품 런칭 이벤트', detail:'이벤트 페이지 · 상세 구성', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1100&q=85' },
-  { category:'event', title:'브랜드 스페셜 프로모션', detail:'캠페인 기획 · 랜딩 페이지', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85' },
+  { category:'event', title:'시즌 프로모션 페이지', detail:'기획 · 이벤트 디자인', thumbnail:'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_01.jpg` },
+  { category:'event', title:'뷰티 시술 캠페인', detail:'프로모션 비주얼 · 랜딩 페이지', thumbnail:'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_02.jpg` },
+  { category:'event', title:'신제품 런칭 이벤트', detail:'이벤트 페이지 · 상세 구성', thumbnail:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_03.jpg` },
+  { category:'event', title:'브랜드 스페셜 프로모션', detail:'캠페인 기획 · 랜딩 페이지', thumbnail:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_04.jpg` },
+  { category:'event', title:'스킨케어 시즌 기획전', detail:'브랜드 캠페인 · 이벤트 페이지', thumbnail:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_05.jpg` },
+  { category:'event', title:'클리닉 특별 프로모션', detail:'시술 안내 · 프로모션 디자인', thumbnail:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_06.jpg` },
+  { category:'event', title:'클린 뷰티 캠페인', detail:'콘텐츠 기획 · 랜딩 페이지', thumbnail:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_01.jpg` },
+  { category:'event', title:'시즌 한정 혜택 페이지', detail:'프로모션 기획 · 이벤트 디자인', thumbnail:'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_02.jpg` },
+  { category:'event', title:'브랜드 기획전 페이지', detail:'브랜드 소개 · 온라인 기획전', thumbnail:'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_03.jpg` },
+  { category:'event', title:'뷰티 클래스 이벤트', detail:'이벤트 콘텐츠 · 비주얼 디자인', thumbnail:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_04.jpg` },
+  { category:'event', title:'브랜드 기념 프로모션', detail:'캠페인 페이지 · 콘텐츠 구성', thumbnail:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_05.jpg` },
+  { category:'event', title:'시그니처 런칭 이벤트', detail:'신제품 소개 · 랜딩 페이지', thumbnail:'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&h=700&q=85', image:`${localImageRoot}landing_06.jpg` },
   { category:'sns', title:'뷰티 시술 콘텐츠', detail:'SNS 카드 콘텐츠', image:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85' },
   { category:'sns', title:'브랜드 프로모션 카드뉴스', detail:'콘텐츠 기획 · 디자인', image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=85' },
   { category:'sns', title:'제품 사용 가이드', detail:'SNS 콘텐츠 · 인포그래픽', image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85' },
@@ -39,8 +47,8 @@ Object.keys(categoryNames).forEach(category => {
   const target = document.querySelector(`[data-projects="${category}"]`);
   if (!target) return;
   target.innerHTML = list.map((project,index) => `
-    <article class="project-card" tabindex="0" role="button" aria-label="${project.title} 크게 보기" data-title="${project.title}" data-image="${project.image}">
-      <div class="project-image"><img src="${project.image}" alt="${project.title}" loading="lazy"></div>
+    <article class="project-card" tabindex="0" role="button" aria-label="${project.title} 크게 보기" data-title="${project.title}" data-category="${category}" data-image="${project.image}">
+      <div class="project-image"><img src="${project.thumbnail || project.image}" alt="${project.title}" loading="lazy"></div>
       <div class="project-caption"><div><h3>${project.title}</h3><p>${project.detail}</p></div><span class="project-no">${categoryNames[category]} / ${String(index+1).padStart(2,'0')}</span></div>
     </article>`).join('');
   const count = document.querySelector(`[data-count="${category}"]`);
@@ -58,7 +66,7 @@ menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('ari
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menuButton.setAttribute('aria-expanded','false');nav.classList.remove('open')}));
 const lightbox=document.querySelector('.lightbox');
 const lightboxImage=lightbox.querySelector('img');
-function openProject(card){lightboxImage.src=card.dataset.image;lightboxImage.alt=card.dataset.title;lightbox.showModal()}
+function openProject(card){lightbox.classList.toggle('is-scrollable',card.dataset.category==='event');lightbox.scrollTop=0;lightboxImage.src=card.dataset.image;lightboxImage.alt=card.dataset.title;lightbox.showModal()}
 document.querySelectorAll('.project-card').forEach(card=>{card.addEventListener('click',()=>openProject(card));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject(card)}})});
 lightbox.querySelector('.lightbox-close').addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
