@@ -1,9 +1,15 @@
 // 프로젝트를 추가/수정할 때는 이 배열만 편집하세요.
-// category: web, event, sns, editorial, archive
+// category: design, web, event, sns, editorial, archive
 // 이미지를 저장소의 img 폴더에 두고 "img/파일명.jpg" 경로를 넣으면 됩니다.
 const localImageRoot = window.location.hostname.endsWith('github.io') ? '/portfolio/img/' : 'img/';
 const projects = [
-  { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_01.jpg` },
+  { category:'design', title:'웹디자인 01', detail:'웹 디자인 · 비주얼 구성', image:`${localImageRoot}home_01.jpg` },
+  { category:'design', title:'웹디자인 02', detail:'웹 디자인 · 비주얼 구성', image:`${localImageRoot}home_02.jpg` },
+  { category:'design', title:'웹디자인 03', detail:'웹 디자인 · 비주얼 구성', image:`${localImageRoot}home_03.jpg` },
+  { category:'design', title:'웹디자인 04', detail:'웹 디자인 · 비주얼 구성', image:`${localImageRoot}home_04.jpg` },
+  { category:'design', title:'웹디자인 05', detail:'웹 디자인 · 비주얼 구성', image:`${localImageRoot}home_05.jpg` },
+  { category:'design', title:'웹디자인 06', detail:'웹 디자인 · 비주얼 구성', image:`${localImageRoot}home_06.jpg` },
+  { category:'web', title:'홈페이지 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_01.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_02.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_03.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_04.jpg` },
@@ -19,14 +25,10 @@ const projects = [
   { category:'event', title:'성형앱 안면윤곽 이벤트', detail:'컨텐츠 기획 · 디자인', thumbnail:`${localImageRoot}event_facialcontouring_th.jpg`, image:`${localImageRoot}event_facialcontouring.jpg` },
   { category:'event', title:'성형앱 피부 이벤트', detail:'컨텐츠 기획 · 디자인', thumbnail:`${localImageRoot}event_rejuran_th.jpg`, image:`${localImageRoot}event_rejuran.jpg` },
   { category:'event', title:'성형앱 안면윤곽 이벤트', detail:'컨텐츠 기획 · 디자인', thumbnail:`${localImageRoot}event_T-incision_th.jpg`, image:`${localImageRoot}event_T-incision.jpg` },
-  { category:'sns', title:'뷰티 시술 콘텐츠', detail:'SNS 카드 콘텐츠', image:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85' },
-  { category:'sns', title:'브랜드 프로모션 카드뉴스', detail:'콘텐츠 기획 · 디자인', image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=85' },
-  { category:'sns', title:'제품 사용 가이드', detail:'SNS 콘텐츠 · 인포그래픽', image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85' },
-  { category:'sns', title:'시즌 캠페인 비주얼', detail:'피드 · 배너 디자인', image:'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85' },
-  { category:'sns', title:'신제품 런칭 콘텐츠', detail:'SNS 캠페인 · 비주얼 디자인', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85' },
-  { category:'sns', title:'스킨케어 브랜드 스토리', detail:'브랜드 콘텐츠 · 아트 디렉션', image:'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=1100&q=85' },
-  { category:'sns', title:'뷰티 팁 콘텐츠 시리즈', detail:'콘텐츠 기획 · 카드 디자인', image:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1100&q=85' },
-  { category:'sns', title:'시즌 기획전 콘텐츠', detail:'프로모션 콘텐츠 · 피드 디자인', image:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1100&q=85' },
+  { category:'sns', title:'SNS 콘텐츠 01', detail:'콘텐츠 기획 · 디자인', image:`${localImageRoot}insta_01.jpg` },
+  { category:'sns', title:'SNS 콘텐츠 02', detail:'콘텐츠 기획 · 디자인', image:`${localImageRoot}insta_02.jpg` },
+  { category:'sns', title:'SNS 콘텐츠 03', detail:'콘텐츠 기획 · 디자인', image:`${localImageRoot}insta_03.jpg` },
+  { category:'sns', title:'SNS 콘텐츠 04', detail:'콘텐츠 기획 · 디자인', image:`${localImageRoot}insta_04.jpg` },
   { category:'editorial', title:'뷰티 브랜드 에디토리얼', detail:'이미지 · 타이포그래피 레이아웃', image:'https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1400&q=85' },
   { category:'editorial', title:'콘텐츠 레이아웃 모음', detail:'편집 디자인 · 비주얼 구성', image:'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=85' },
   { category:'archive', title:'Beauty visual 01', detail:'Web visual', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=750&q=80' },
@@ -39,7 +41,7 @@ const projects = [
   { category:'archive', title:'Beauty visual 08', detail:'Campaign', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=750&q=80' }
 ];
 
-const categoryNames = { web:'WEB', event:'EVENT', sns:'SNS', editorial:'EDITORIAL', archive:'ARCHIVE' };
+const categoryNames = { design:'DESIGN', web:'WEB', event:'EVENT', sns:'SNS', editorial:'EDITORIAL', archive:'ARCHIVE' };
 Object.keys(categoryNames).forEach(category => {
   const list = projects.filter(project => project.category === category);
   const target = document.querySelector(`[data-projects="${category}"]`);

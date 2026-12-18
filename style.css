@@ -283,7 +283,7 @@ a {
 
 .category-links {
     display: grid;
-    grid-template-columns: repeat(5, 1fr)
+    grid-template-columns: repeat(6, 1fr)
 }
 
 .category-links>a {
@@ -337,7 +337,7 @@ a {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    margin-bottom: 34px
+    margin-bottom: 52px
 }
 
 .work-heading .eyebrow {
@@ -387,7 +387,18 @@ a {
 .project-card {
     min-width: 0;
     position: relative;
-    cursor: pointer
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent
+}
+
+.project-card:focus {
+    outline: none
+}
+
+.project-card:focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 4px;
+    border-radius: .5em
 }
 
 .project-image {
@@ -478,12 +489,39 @@ a {
     object-position: top center
 }
 
+#design {
+    background: #e8e7e2
+}
+
+#design .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 18px
+}
+
+#design .project-image {
+    aspect-ratio: auto
+}
+
+#design .project-image img {
+    height: auto;
+    object-fit: contain;
+    object-position: top center
+}
+
+#design .project-card:hover .project-image img {
+    transform: none
+}
+
+#web {
+    background: #dfe1e4
+}
+
 .event-section {
-    background: #deded8
+    background: #d7d9dc
 }
 
 .event-section .work-heading h2 span {
-    color: #70716c
+    color: #70747a
 }
 
 .event-grid {
@@ -496,7 +534,7 @@ a {
 }
 
 .event-section .project-image {
-    background: #c9c9c3
+    background: #c4c7cb
 }
 
 .event-section .project-image img {
@@ -504,33 +542,50 @@ a {
 }
 
 .sns-section {
-    background: #f7f3ee
+    background: #2b2b29;
+    color: #f5f4f0
+}
+
+.sns-section .work-heading .eyebrow,
+.sns-section .work-count {
+    color: #b8b8b1
+}
+
+.sns-section .work-heading h2 span {
+    color: #c7c7c0
+}
+
+.sns-section .work-heading>div>p,
+.sns-section .project-caption p,
+.sns-section .project-caption .project-no {
+    color: #aaa9a3
 }
 
 .sns-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: start;
     gap: 28px 18px
 }
 
 .sns-grid .project-image {
-    aspect-ratio: 1.28
+    aspect-ratio: 1
 }
 
 .sns-section .project-image {
-    background: #f5b9d3
+    background: #3b3d3d
 }
 
 .sns-section .project-image img {
+    object-position: top center;
     filter: saturate(1.08)
 }
 
 .editorial-section {
-    background: #d9f1ef
+    background: #e2e4e6
 }
 
 .editorial-section .work-heading h2 span {
-    color: #488e8d
+    color: #72777d
 }
 
 .editorial-grid {
@@ -543,7 +598,7 @@ a {
 }
 
 .editorial-section .project-image {
-    background: #adc9c6
+    background: #c7cace
 }
 
 .archive-section {
@@ -592,7 +647,7 @@ a {
 }
 
 .about {
-    background: var(--lime);
+    background: #e8e7e2;
     padding: 84px 5vw 91px
 }
 
@@ -673,6 +728,7 @@ a {
 .lightbox {
     box-sizing: border-box;
     border: 0;
+    outline: none;
     background: transparent;
     width: fit-content;
     height: fit-content;
@@ -741,6 +797,7 @@ a {
     display: grid;
     place-items: center;
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
     box-shadow: none
 }
 
@@ -830,7 +887,7 @@ a {
     }
 
     .sns-grid {
-        grid-template-columns: repeat(2, 1fr)
+        grid-template-columns: repeat(4, minmax(0, 1fr))
     }
 }
 
@@ -995,19 +1052,6 @@ a {
         border-bottom: 0
     }
 
-    .category-links>a:last-child {
-        grid-column: 1/-1;
-        width: 50%;
-        justify-self: center;
-        min-height: 65px;
-        padding-left: 0;
-        border-right: 0
-    }
-
-    .category-links>a:last-child .category-no {
-        margin-bottom: 8px
-    }
-
     .category-no {
         margin-bottom: 10px
     }
@@ -1027,7 +1071,7 @@ a {
 
     .work-heading {
         display: block;
-        margin-bottom: 23px
+        margin-bottom: 34px
     }
 
     .work-heading .eyebrow {
@@ -1073,12 +1117,12 @@ a {
     }
 
     .sns-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 24px
     }
 
     .sns-grid .project-image {
-        aspect-ratio: 1.28
+        aspect-ratio: 1
     }
 
     .editorial-grid {
