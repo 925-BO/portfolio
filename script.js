@@ -1,5 +1,5 @@
 // 프로젝트를 추가/수정할 때는 이 배열만 편집하세요.
-// category: design, web, event, sns, editorial, archive
+// category: web, design, homevisual, event, sns, editorial, archive
 // 이미지를 저장소의 img 폴더에 두고 "img/파일명.jpg" 경로를 넣으면 됩니다.
 const localImageRoot = window.location.hostname.endsWith('github.io') ? '/portfolio/img/' : 'img/';
 const projects = [
@@ -13,6 +13,9 @@ const projects = [
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_04.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_05.jpg` },
   { category:'web', title:'성형외과 이벤트 랜딩페이지', detail:'컨텐츠 기획 · 디자인 · 퍼블리싱', image:`${localImageRoot}landing_06.jpg` },
+  { category:'homevisual', title:'홈페이지 메인 비주얼', detail:'PC · 모바일 메인 비주얼 디자인', image:`${localImageRoot}home_visual_01.jpg` },
+  { category:'homevisual', title:'홈페이지 메인 비주얼', detail:'PC · 모바일 메인 비주얼 디자인', image:`${localImageRoot}home_visual_02.jpg` },
+  { category:'homevisual', title:'홈페이지 메인 비주얼', detail:'PC · 모바일 메인 비주얼 디자인', image:`${localImageRoot}home_visual_03.jpg` },
   { category:'event', title:'성형앱 이마축소 이벤트', detail:'컨텐츠 기획 · 디자인', thumbnail:`${localImageRoot}event_forehead_th.jpg`, image:`${localImageRoot}event_forehead.jpg` },
   { category:'event', title:'성형앱 눈성형 이벤트', detail:'컨텐츠 기획 · 디자인', thumbnail:`${localImageRoot}event_eye_th.jpg`, image:`${localImageRoot}event_eye.jpg` },
   { category:'event', title:'성형앱 코성형 이벤트', detail:'컨텐츠 기획 · 디자인', thumbnail:`${localImageRoot}event_princess_th.jpg`, image:`${localImageRoot}event_princess.jpg` },
@@ -30,17 +33,13 @@ const projects = [
   { category:'editorial', title:'에디토리얼 디자인', detail:'편집 디자인 · 컨텐츠 기획', image:`${localImageRoot}editorial_01.jpg` },
   { category:'editorial', title:'에디토리얼 디자인', detail:'편집 디자인 · 컨텐츠 기획', image:`${localImageRoot}editorial_02.jpg` },
   { category:'editorial', title:'에디토리얼 디자인', detail:'편집 디자인 · 컨텐츠 기획', image:`${localImageRoot}editorial_03.jpg` },
-  { category:'archive', title:'Beauty visual 01', detail:'Web visual', image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 02', detail:'Campaign', image:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 03', detail:'Social content', image:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 04', detail:'Promotion', image:'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 05', detail:'Web visual', image:'https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 06', detail:'Editorial', image:'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 07', detail:'Social content', image:'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=750&q=80' },
-  { category:'archive', title:'Beauty visual 08', detail:'Campaign', image:'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=750&q=80' }
+  { category:'archive', title:'아카이브 01', detail:'비주얼 디자인', image:`${localImageRoot}archive_01.jpg` },
+  { category:'archive', title:'아카이브 02', detail:'비주얼 디자인', image:`${localImageRoot}archive_02.jpg` },
+  { category:'archive', title:'아카이브 03', detail:'비주얼 디자인', image:`${localImageRoot}archive_03.jpg` },
+  { category:'archive', title:'아카이브 04', detail:'비주얼 디자인', image:`${localImageRoot}archive_04.jpg` }
 ];
 
-const categoryNames = { design:'DESIGN', web:'WEB', event:'EVENT', sns:'SNS', editorial:'EDITORIAL', archive:'ARCHIVE' };
+const categoryNames = { web:'WEB', design:'DESIGN', homevisual:'VISUAL', event:'EVENT', sns:'SNS', editorial:'EDITORIAL', archive:'ARCHIVE' };
 Object.keys(categoryNames).forEach(category => {
   const list = projects.filter(project => project.category === category);
   const target = document.querySelector(`[data-projects="${category}"]`);
