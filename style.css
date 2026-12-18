@@ -494,7 +494,7 @@ a {
 }
 
 #design .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 28px 18px
 }
 
@@ -506,10 +506,6 @@ a {
     height: auto;
     object-fit: contain;
     object-position: top center
-}
-
-#design .project-card:hover .project-image img {
-    transform: none
 }
 
 #web {
@@ -589,12 +585,18 @@ a {
 }
 
 .editorial-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px 18px
 }
 
 .editorial-grid .project-image {
-    aspect-ratio: 1.28
+    aspect-ratio: auto
+}
+
+.editorial-grid .project-image img {
+    height: auto;
+    object-fit: contain;
+    object-position: top center
 }
 
 .editorial-section .project-image {
@@ -863,6 +865,10 @@ a {
         grid-template-columns: repeat(2, minmax(0, 1fr))
     }
 
+    #design .project-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
     .work-heading {
         align-items: center;
     }
@@ -952,7 +958,7 @@ a {
 
     .intro-title {
         display: block;
-        margin-top: 74px
+        margin-top: 58px
     }
 
     .intro h1 {
@@ -961,7 +967,7 @@ a {
 
     .intro-aside {
         padding: 0;
-        margin-top: 24px;
+        margin-top: 0;
         justify-content: space-between
     }
 
@@ -976,7 +982,7 @@ a {
     .intro-bottom {
         margin-top: 49px;
         align-items: start;
-        gap: 20px;
+        gap: 34px;
         flex-direction: column
     }
 
@@ -1107,6 +1113,10 @@ a {
         gap: 24px 12px
     }
 
+    #design .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
     .event-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 24px 12px
@@ -1126,12 +1136,12 @@ a {
     }
 
     .editorial-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 24px 12px
     }
 
     .editorial-grid .project-image {
-        aspect-ratio: 1.1
+        aspect-ratio: auto
     }
 
     .archive-grid {
